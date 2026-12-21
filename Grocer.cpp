@@ -1,7 +1,7 @@
 /*
 Author:  Andres Delgado
 Description:  CS210 Project Three Corner Grocer Assignment
-This code reads a file of items, stores items sold to a file "frequency.dat". This code keeps track of items sold and provides an item count intended to keep a days running total of items sold.  It also presents the user with a menu that allowsthem to select from the following functions/choices:
+This code reads a file of items, stores items sold to a file "frequency.dat". This code keeps track of items sold and provides an item count intended to keep a days running total of items sold.  It also presents the user with a menu that allows them to select from the following functions/choices:
 Search for an item or word(Returns a Numeric Value), print a list of all items with their counts, print a histogram, or exit.
 Date:  12/09/2026
 */
@@ -35,7 +35,7 @@ public:
         return true;
     }
 
-    // Writeing to the backup file
+    // Writing to the backup file
     void writeBackup(string fileName) {
         ofstream outFile(fileName);
 
@@ -82,7 +82,7 @@ void showMenu() {
     cout << endl;
     cout << "1. Look up item" << endl;
     cout << "2. Print all items with their counts" << endl;
-    cout << "3. Print Item History" << endl;
+    cout << "3. Print Historgram" << endl;
     cout << "4. Exit" << endl;
     cout << "Choose an Option: ";
 }
@@ -94,7 +94,7 @@ int main() {
 
     // Loading data and creating frequency.dat file
     if (!tracker.loadFile("CS210_Project_Three_Input_File.txt")) {
-        return 1;   // Exit if the file cant be read
+        return 1;   // Exit if the file can't be read
     }
     tracker.writeBackup("frequency.dat");
 
